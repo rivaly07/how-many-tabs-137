@@ -6,6 +6,8 @@
 
 The program writes an honest count of 137 open browser tabs to `/output/entry.txt`. It creates the output directory when needed and verifies that the entry contains only 1–5 digits.
 
+Bounty page: https://make.fun/bounty/u-danu-how-many-tabs-do-you-have-open-d86e783d
+
 ## Run it
 
 ```sh

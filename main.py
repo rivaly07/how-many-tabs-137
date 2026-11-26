@@ -1,3 +1,9 @@
+"""make.fun bounty "How Many Tabs Do You Have Open?"
+(u-danu-how-many-tabs-do-you-have-open-d86e783d, program/v1, python3.13).
+
+The entry is the three-byte count 137 written to entry.txt.
+"""
+
 import os
 from pathlib import Path
 import sys
